@@ -1,5 +1,31 @@
 #EXTM3U
 
+############################################################################################## Harry Potter ##################################################################################################
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/wuMc08IPKEatf9rnMNXvIDxqP4W_big.jpg" group-title="Harry Potter",Harry Potter and the Philosopher's Stone (2001)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397231.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/sdEOH0992YZ0QSxgXNIGLq1ToUi_big.jpg" group-title="Harry Potter",Harry Potter and the Chamber of Secrets (2002)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/391117.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/aWxwnYoe8p2d2fcxOqtvAtJ72Rw_big.jpg" group-title="Harry Potter",Harry Potter and the Prisoner of Azkaban (2004)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397232.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/fECBtHlr0RB3foNHDiCBXeg9Bv9_big.jpg" group-title="Harry Potter",Harry Potter and the Goblet of Fire (2005)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397229.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/m3kg11bRlnI46mXEL3KCOJ3n9Zn_big.jpg" group-title="Harry Potter",Harry Potter and the Order of the Phoenix (2007)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/389565.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="6.Harry Potter and the Half-Blood Prince" tvg-logo="https://l.pha.tv/8/z7uo9zmQdQwU5ZJHFpv2Upl30i1_big.jpg" group-title="Harry Potter",Harry Potter and the Half-Blood Prince (2009)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397230.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/f1geQ0I9UETRF1ed30voZfw8zT_big.jpg" group-title="Harry Potter",Harry Potter and the Deathly Hallows: Part 1 (2010)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397227.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://l.pha.tv/8/da22ZBmrDOXOCDRvr8Gic8ldhv4_big.jpg" group-title="Harry Potter",Harry Potter and the Deathly Hallows: Part 2 (2011)
+http://joywatch.tv:8080/movie/jwxruwaidxt/hh6784/397228.mp4
+
 ############################################################################################## Indiana Jones ##################################################################################################
 
 #EXTINF:-1 tvg-id="" tvg-name="Indiana Jones and the Dial of Destiny (2023)" tvg-logo="https://image.tmdb.org/t/p/w400/Af4bXE63pVsb2FtbW8uYIyPBadD.jpg" group-title="Indiana Jones",Indiana Jones and the Dial of Destiny (2023)
